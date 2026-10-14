@@ -805,6 +805,12 @@ kbd.key {
 .game__arrow { font-size: var(--fs-md); color: var(--text-3); transition: color var(--t-fast); }
 .game:hover .game__arrow { color: var(--cyan); }
 
+/* Featured tool on the tools page: logo, short description and links. */
+.window__body.feature__body { min-height: 0; display: grid; justify-items: center; gap: 18px; padding: 32px 20px 30px; text-align: center; }
+.feature__logo { width: min(100%, 520px); height: auto; }
+.feature__text { max-width: 62ch; color: var(--text-2); }
+.feature__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+
 
 /* --------------------------------------------------------------------------
    Two-column tool layout (sidebar + content)
