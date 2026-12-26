@@ -14,27 +14,31 @@
       'Hello friend.',
       'Hello friend? That\'s lame..'
     ];
-    var pi = 0, ci = 0, deleting = false, twTimer;
+    var REST = 4500; // how long a finished phrase stays
+    // The page already shows the first phrase. Only the part that differs from the next phrase is removed and retyped.
+    var pi = 0, ci = PHRASES[0].length, deleting = true, twTimer;
+
+    function shared(a, b) { var n = 0; while (n < a.length && a[n] === b[n]) n++; return n; }
 
     function twStep() {
-      if (!fxOn()) { tw.textContent = PHRASES[0]; twTimer = setTimeout(twStep, 800); return; }
-      var phrase = PHRASES[pi];
+      if (!fxOn()) { pi = 0; ci = PHRASES[0].length; deleting = true; tw.textContent = PHRASES[0]; twTimer = setTimeout(twStep, 800); return; }
+      var phrase = PHRASES[pi], next = PHRASES[(pi + 1) % PHRASES.length];
       var delay;
       if (deleting) {
         ci--;
         tw.textContent = phrase.slice(0, ci);
-        delay = 28;
-        if (ci === 0) { deleting = false; pi = (pi + 1) % PHRASES.length; delay = 450; }
+        delay = 50;
+        if (ci <= shared(phrase, next)) { deleting = false; pi = (pi + 1) % PHRASES.length; delay = 500; }
       } else {
         ci++;
         tw.textContent = phrase.slice(0, ci);
-        delay = 55 + Math.random() * 60;
-        if (phrase[ci - 1] === '?') delay = 900;
-        if (ci === phrase.length) { deleting = true; delay = 2200; }
+        delay = 90 + Math.random() * 50;
+        if (phrase[ci - 1] === '?') delay = 1100;
+        if (ci === phrase.length) { deleting = true; delay = REST; }
       }
       twTimer = setTimeout(twStep, delay);
     }
-    setTimeout(twStep, 700);
+    setTimeout(twStep, REST);
   }
 
   /* ------------------------------------------------------------------ */

@@ -6,24 +6,28 @@
   <title>marulecha | Offensive Security</title>
   <meta name="description" content="Penetration testing, red teaming and security research. Vulnerability write-ups, a web application testing checklist and free security tools.">
   <meta name="keywords" content="marulecha, Cyber Security, Pentesting, Penetration Tester, Red Team, OSCP, CRTO">
-  <meta name="theme-color" content="#0a0718">
+  <meta name="theme-color" content="#0b0b0c">
   <meta property="og:type" content="website">
   <meta property="og:title" content="marulecha | Offensive Security">
   <meta property="og:description" content="Penetration testing, red teaming and security research. Vulnerability write-ups, a web app testing checklist and free tools.">
   <meta property="og:image" content="https://marulecha.com/static/img/spacelettuce.webp">
   <meta property="og:url" content="https://marulecha.com/">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://marulecha.com/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="static/css/theme.css?v=20261014a">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="static/css/theme.css?v=20261226e">
   <link rel="icon" href="static/img/favicon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="static/img/spacelettuceIcon-160.png">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebSite","name":"marulecha","url":"https://marulecha.com/","description":"Penetration testing, red teaming and security research. Vulnerability write-ups, a web application testing checklist and free security tools.","author":{"@type":"Person","alternateName":"marulecha","jobTitle":"Offensive Security Engineer","url":"https://marulecha.com/","sameAs":["https://github.com/marulecha","https://www.linkedin.com/in/agisilaos-maroulis-a31878b5/","https://app.hackthebox.com/public/users/1440"]}}
+  </script>
 </head>
 
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="backdrop" aria-hidden="true"></div>
   <canvas id="matrix" aria-hidden="true"></canvas>
-  <div class="scanlines" aria-hidden="true"></div>
 
   <header class="site-header">
     <div class="container">
@@ -33,12 +37,12 @@
       </a>
 
       <nav class="nav" id="site-nav" aria-label="Primary">
-        <a href="index.html">~/home</a>
+        <a href="index.html">home</a>
         <a href="pages/resume.html">resume</a>
         <a href="pages/contact.html">contact</a>
         <a href="pages/webapptools.html" data-match="webapptools.html vulndb.html webChecklist.html domainscan.html">tools</a>
-        <a href="pages/games.html">games</a>
         <div class="nav__social">
+          <a href="https://app.grayswan.ai/profile" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.6 6.4 5.6C7 4 8.3 3 9.9 3c2.3 0 3.9 1.7 3.9 3.9 0 3-3.6 4.3-3.9 7.1H7.7c0-3.7 3.8-4.9 3.8-7.1 0-.95-.65-1.65-1.6-1.65-.9 0-1.5.6-1.7 1.45L7.9 7.9z"/><path d="M7.7 14c0 4 2.7 7 6.8 7 4.7 0 7.5-3.6 7.5-10.5-2.2 1.7-4.3 2.2-6.3 2.2-2.2 0-3.7.5-5.1 1.3z"/></svg>Gray Swan</a>
           <a href="https://www.linkedin.com/in/agisilaos-maroulis-a31878b5/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>LinkedIn</a>
           <a href="https://github.com/marulecha" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>GitHub</a>
           <a href="https://app.hackthebox.com/public/users/1440" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.18l7.46 3.73L12 11.63 4.54 7.91 12 4.18zM4 9.7l7 3.5v6.61l-7-3.5V9.7zm9 10.11v-6.61l7-3.5v6.61l-7 3.5z"/></svg>Hack The Box</a>
@@ -46,6 +50,9 @@
       </nav>
 
       <div class="header-actions">
+        <a class="icon-btn social" href="https://app.grayswan.ai/profile" target="_blank" rel="noopener" aria-label="Gray Swan" title="Gray Swan">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.6 6.4 5.6C7 4 8.3 3 9.9 3c2.3 0 3.9 1.7 3.9 3.9 0 3-3.6 4.3-3.9 7.1H7.7c0-3.7 3.8-4.9 3.8-7.1 0-.95-.65-1.65-1.6-1.65-.9 0-1.5.6-1.7 1.45L7.9 7.9z"/><path d="M7.7 14c0 4 2.7 7 6.8 7 4.7 0 7.5-3.6 7.5-10.5-2.2 1.7-4.3 2.2-6.3 2.2-2.2 0-3.7.5-5.1 1.3z"/></svg>
+        </a>
         <a class="icon-btn social" href="https://www.linkedin.com/in/agisilaos-maroulis-a31878b5/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
         </a>
@@ -55,12 +62,6 @@
         <a class="icon-btn social" href="https://app.hackthebox.com/public/users/1440" target="_blank" rel="noopener" aria-label="Hack The Box" title="Hack The Box">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.18l7.46 3.73L12 11.63 4.54 7.91 12 4.18zM4 9.7l7 3.5v6.61l-7-3.5V9.7zm9 10.11v-6.61l7-3.5v6.61l-7 3.5z"/></svg>
         </a>
-        <span class="divider-v" aria-hidden="true"></span>
-        <label class="fx-toggle" title="Toggle background effects">
-          <input type="checkbox" id="fx-switch" aria-label="Background effects">
-          <span class="fx-toggle__track" aria-hidden="true"></span>
-          <span class="fx-toggle__label">fx</span>
-        </label>
         <button class="icon-btn nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
           <svg class="i-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
           <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7 2.9 18.3 9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg>
@@ -70,59 +71,57 @@
   </header>
 
   <main id="main" class="container page">
-    <!-- Hero -->
-    <section class="hero">
-      <div data-reveal>
-        <div class="prompt"><b>root@marulecha</b>:<i>~</i>$ ./whoami.sh</div>
-        <h1 class="hero__title"><span class="tw" id="typewriter">Hello friend.</span></h1>
-        <p class="hero__tags">penetration testing · AI red team · security research · web &amp; cloud</p>
-        <div class="hero__cta">
-          <a class="btn btn--primary" href="pages/webapptools.html">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.9 14.3l5.4 5.4 1.4-1.4-5.4-5.4A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
-            Browse tools
-          </a>
-          <a class="btn btn--ghost" href="pages/games.html">Play games</a>
+    <section class="hello">
+      <div>
+        <h1 class="hello__title"><span class="sr-only">Hello friend.</span><span aria-hidden="true"><span id="typewriter">Hello friend.</span><span class="tcursor"></span></span></h1>
+        <div class="hello__cta">
+          <a class="btn btn--primary" href="#tools">Browse tools</a>
+          <a class="btn" href="pages/resume.html">Read my resume</a>
         </div>
       </div>
+      <canvas class="glyphs" width="840" height="880" data-glyphs="static/img/glyphs-astronaut.png" role="img" aria-label="An astronaut with a lettuce inside the helmet, drawn with matrix characters"></canvas>
+    </section>
 
-      <div class="hero__visual" data-reveal="2">
-        <div class="window window--lit" role="img" aria-label="Animated terminal showing a reverse shell being caught with netcat">
-          <div class="window__bar">
-            <span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span>
-            <span class="window__title">kali@kali: nc -lvnp 1337</span>
-          </div>
-          <div class="window__body" id="terminal" aria-hidden="true"></div>
-        </div>
+    <section class="block" id="tools" aria-labelledby="tools-title">
+      <h2 class="section-title" id="tools-title">Tools</h2>
+      <div class="tiles">
+        <a class="tile tile--7" href="pages/domainscan.html">
+          <span class="tile__view" data-preview="osint" aria-hidden="true"></span>
+          <span class="tile__cap"><span class="tile__name">osint</span><span class="tile__desc">Passive domain recon in your browser</span><span class="tile__go" aria-hidden="true">→</span></span>
+        </a>
+        <a class="tile tile--5" href="pages/vulndb.html">
+          <span class="tile__view" data-preview="vulndb" aria-hidden="true"></span>
+          <span class="tile__cap"><span class="tile__name">vulndb</span><span class="tile__desc">Report-ready write-ups for web application findings</span><span class="tile__go" aria-hidden="true">→</span></span>
+        </a>
+        <a class="tile tile--5" href="pages/webChecklist.html">
+          <span class="tile__view" data-preview="checklist" aria-hidden="true"></span>
+          <span class="tile__cap"><span class="tile__name">checklist</span><span class="tile__desc">Web application testing checklist, OWASP-aligned</span><span class="tile__go" aria-hidden="true">→</span></span>
+        </a>
+        <a class="tile tile--7" href="pages/webapptools.html">
+          <span class="tile__view" data-preview="notepluspp" aria-hidden="true"></span>
+          <span class="tile__cap"><span class="tile__name">notepluspp</span><span class="tile__desc">A copy of Notepad++ for macOS</span><span class="tile__go" aria-hidden="true">→</span></span>
+        </a>
+        <a class="tile tile--6" href="https://polyword.marulecha.com/" target="_blank" rel="noopener">
+          <span class="tile__view" data-preview="polyword" aria-hidden="true"></span>
+          <span class="tile__cap"><span class="tile__name">polyword</span><span class="tile__desc">Targeted password list generator</span><span class="tile__go" aria-hidden="true">↗</span></span>
+        </a>
+        <a class="tile tile--6" href="https://tko.marulecha.com/" target="_blank" rel="noopener">
+          <span class="tile__view" data-preview="tko" aria-hidden="true"></span>
+          <span class="tile__cap"><span class="tile__name">tko</span><span class="tile__desc">Single subdomain takeover scanner</span><span class="tile__go" aria-hidden="true">↗</span></span>
+        </a>
       </div>
     </section>
 
-    <!-- Directory -->
-    <section class="section" aria-labelledby="games-title">
-      <div class="section__head">
-        <h2 id="games-title">explore</h2>
-      </div>
-      <div class="game-grid">
-        <a class="window game portal" href="pages/webapptools.html" data-reveal="1">
-          <div class="window__bar"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">~/tools</span></div>
-          <div class="window__body portal__body">
-            <svg class="portal__icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
-            <div class="portal__text">
-              <div class="game__name">tools</div>
-              <div class="game__meta">vulndb · checklist · osint +2</div>
-            </div>
-            <span class="portal__arrow" aria-hidden="true">→</span>
-          </div>
+    <section class="block" aria-labelledby="more-title">
+      <h2 class="section-title" id="more-title">About me</h2>
+      <div class="tiles">
+        <a class="tile tile--7" href="pages/resume.html">
+          <span class="tile__view pv-badges"><span><img src="static/img/oscp1.png" alt="" loading="lazy">OSCP</span><span><img src="static/img/crto1.png" alt="" loading="lazy">CRTO</span><span><img src="static/img/oasp1.png" alt="" loading="lazy">OASP</span><span><img src="static/img/crpt1.png" alt="" loading="lazy">CRT</span><span><img src="static/img/ccna1.png" alt="" loading="lazy">CCNA</span></span>
+          <span class="tile__cap"><span class="tile__name">resume</span><span class="tile__desc">Experience, certifications and focus areas</span><span class="tile__go" aria-hidden="true">→</span></span>
         </a>
-        <a class="window game portal" href="pages/games.html" data-reveal="2">
-          <div class="window__bar"><span class="window__dot"></span><span class="window__dot"></span><span class="window__dot"></span><span class="window__title">~/games</span></div>
-          <div class="window__body portal__body">
-            <svg class="portal__icon" viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 8V4H8M6 8h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2zM2 14h2M20 14h2"/><path class="portal__blip" pathLength="1" d="M9 13v2M15 13v2"/></svg>
-            <div class="portal__text">
-              <div class="game__name">games</div>
-              <div class="game__meta">prompting games against an AI · soon</div>
-            </div>
-            <span class="portal__arrow" aria-hidden="true">→</span>
-          </div>
+        <a class="tile tile--5" href="pages/contact.html">
+          <span class="tile__view pv-courier" aria-hidden="true"><canvas class="glyphs" width="840" height="1010" data-glyphs="static/img/glyphs-courier.png"></canvas></span>
+          <span class="tile__cap"><span class="tile__name">contact</span><span class="tile__desc">LinkedIn or email</span><span class="tile__go" aria-hidden="true">→</span></span>
         </a>
       </div>
     </section>
@@ -130,7 +129,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <span>© <span id="year">2026</span> marulecha</span>
+      <span>© <span id="year">2026</span> marulecha<span class="clock" id="clock" hidden></span></span>
       <div class="links">
         <a href="https://www.linkedin.com/in/agisilaos-maroulis-a31878b5/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://github.com/marulecha" target="_blank" rel="noopener">GitHub</a>
@@ -140,8 +139,10 @@
     </div>
   </footer>
 
-  <script src="static/js/site.js?v=20261003l"></script>
-  <script src="static/js/matrix-effect.js?v=20261003m"></script>
-  <script src="static/js/terminal.js?v=20261003n"></script>
+  <script src="static/js/site.js?v=20261116f"></script>
+  <script src="static/js/matrix-effect.js?v=20261116c"></script>
+  <script src="static/js/terminal.js?v=20261226e"></script>
+  <script src="static/js/glyph-portrait.js?v=20261226e"></script>
+  <script src="static/js/previews.js?v=20261226e"></script>
 </body>
 </html>

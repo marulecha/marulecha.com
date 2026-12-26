@@ -121,6 +121,16 @@
       });
     }
 
+    /* Footer clock: current time in Greece, refreshed every 20 seconds */
+    var clock = document.getElementById('clock');
+    if (clock && window.Intl) {
+      var fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Athens', hour: '2-digit', minute: '2-digit' });
+      var tick = function () { clock.textContent = fmt.format(new Date()) + ' in Greece'; };
+      tick();
+      clock.hidden = false;
+      setInterval(tick, 20000);
+    }
+
     /* Footer year */
     var y = document.getElementById('year');
     if (y) y.textContent = String(new Date().getFullYear());
