@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>marulecha | Tools</title>
-  <meta name="description" content="Tools by marulecha: Notepluspp, a copy of Notepad++ for macOS, plus a web application vulnerability database, a penetration testing checklist, passive domain OSINT, the Polyword password list generator and the SubdomainTKO takeover scanner.">
+  <meta name="description" content="Tools by marulecha: Notepluspp, a copy of Notepad++ for macOS, plus a web application vulnerability database, a penetration testing checklist, the Polyword password list generator and the SubdomainTKO takeover scanner.">
   <meta name="theme-color" content="#0b0b0c">
   <meta property="og:type" content="website">
   <meta property="og:title" content="marulecha | Tools">
-  <meta property="og:description" content="Tools by marulecha: Notepluspp, a copy of Notepad++ for macOS, plus a web application vulnerability database, a penetration testing checklist, passive domain OSINT, the Polyword password list generator and the SubdomainTKO takeover scanner.">
+  <meta property="og:description" content="Tools by marulecha: Notepluspp, a copy of Notepad++ for macOS, plus a web application vulnerability database, a penetration testing checklist, the Polyword password list generator and the SubdomainTKO takeover scanner.">
   <meta property="og:image" content="https://marulecha.com/static/img/spacelettuce.webp">
   <meta property="og:url" content="https://marulecha.com/pages/webapptools.html">
   <meta name="twitter:card" content="summary">
@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="../static/css/theme.css?v=20261226e">
+  <link rel="stylesheet" href="../static/css/theme.css?v=20261226m">
   <link rel="icon" href="../static/img/favicon-64.png" type="image/png">
   <link rel="apple-touch-icon" href="../static/img/spacelettuceIcon-160.png">
 </head>
@@ -36,7 +36,7 @@
         <a href="../index.html">home</a>
         <a href="resume.html">resume</a>
         <a href="contact.html">contact</a>
-        <a href="webapptools.html" data-match="webapptools.html vulndb.html webChecklist.html domainscan.html">tools</a>
+        <a href="webapptools.html" data-match="webapptools.html vulndb.html webChecklist.html">tools</a>
         <div class="nav__social">
           <a href="https://app.grayswan.ai/arena/user/6ad86b61fd8f7bc73fad191c" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.6 6.4 5.6C7 4 8.3 3 9.9 3c2.3 0 3.9 1.7 3.9 3.9 0 3-3.6 4.3-3.9 7.1H7.7c0-3.7 3.8-4.9 3.8-7.1 0-.95-.65-1.65-1.6-1.65-.9 0-1.5.6-1.7 1.45L7.9 7.9z"/><path d="M7.7 14c0 4 2.7 7 6.8 7 4.7 0 7.5-3.6 7.5-10.5-2.2 1.7-4.3 2.2-6.3 2.2-2.2 0-3.7.5-5.1 1.3z"/></svg>Gray Swan</a>
           <a href="https://www.linkedin.com/in/agisilaos-maroulis-a31878b5/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>LinkedIn</a>
@@ -90,23 +90,19 @@
     <section class="block" aria-labelledby="tools-title">
       <h2 class="section-title" id="tools-title">All tools</h2>
       <div class="tiles">
-        <a class="tile tile--7" href="domainscan.html">
-          <span class="tile__view" data-preview="osint" aria-hidden="true"></span>
-          <span class="tile__cap"><span class="tile__name">osint</span><span class="tile__desc">Passive domain recon in your browser</span><span class="tile__go" aria-hidden="true">→</span></span>
+        <a class="tile tile--7" href="webChecklist.html">
+          <span class="tile__view pv-check" aria-hidden="true"><span data-preview="checklist"></span><canvas class="glyphs" width="840" height="780" data-glyphs="../static/img/glyphs-bug.png?v=20261226m"></canvas></span>
+          <span class="tile__cap"><span class="tile__name">checklist</span><span class="tile__desc">Web application testing checklist, OWASP-aligned</span><span class="tile__go" aria-hidden="true">→</span></span>
         </a>
         <a class="tile tile--5" href="vulndb.html">
           <span class="tile__view" data-preview="vulndb" aria-hidden="true"></span>
           <span class="tile__cap"><span class="tile__name">vulndb</span><span class="tile__desc">Report-ready write-ups for web application findings</span><span class="tile__go" aria-hidden="true">→</span></span>
         </a>
-        <a class="tile tile--4" href="webChecklist.html">
-          <span class="tile__view" data-preview="checklist" aria-hidden="true"></span>
-          <span class="tile__cap"><span class="tile__name">checklist</span><span class="tile__desc">Web application testing checklist, OWASP-aligned</span><span class="tile__go" aria-hidden="true">→</span></span>
-        </a>
-        <a class="tile tile--4" href="https://polyword.marulecha.com/" target="_blank" rel="noopener">
+        <a class="tile tile--5" href="https://polyword.marulecha.com/" target="_blank" rel="noopener">
           <span class="tile__view" data-preview="polyword" aria-hidden="true"></span>
           <span class="tile__cap"><span class="tile__name">polyword</span><span class="tile__desc">Targeted password list generator</span><span class="tile__go" aria-hidden="true">↗</span></span>
         </a>
-        <a class="tile tile--4" href="https://tko.marulecha.com/" target="_blank" rel="noopener">
+        <a class="tile tile--7" href="https://tko.marulecha.com/" target="_blank" rel="noopener">
           <span class="tile__view" data-preview="tko" aria-hidden="true"></span>
           <span class="tile__cap"><span class="tile__name">tko</span><span class="tile__desc">Single subdomain takeover scanner</span><span class="tile__go" aria-hidden="true">↗</span></span>
         </a>
@@ -128,6 +124,7 @@
 
   <script src="../static/js/site.js?v=20261116f"></script>
   <script src="../static/js/matrix-effect.js?v=20261116c"></script>
-  <script src="../static/js/previews.js?v=20261226e"></script>
+  <script src="../static/js/glyph-portrait.js?v=20261226m"></script>
+  <script src="../static/js/previews.js?v=20261226m"></script>
 </body>
 </html>

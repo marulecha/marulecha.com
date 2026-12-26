@@ -1,36 +1,11 @@
 /* Small pictures of what each tool produces, used by the tiles on the home and
-   tools pages and by the osint start screen. Any element with data-preview="name"
-   gets filled in. Everything here is example data on example.com, except the
+   tools pages. Any element with data-preview="name" gets filled in. Everything here is example data on example.com, except the
    checklist, which shows this visitor's own saved progress. */
 (function () {
   'use strict';
 
   // this file sits in static/js, the images next door in static/img
   var IMG = document.currentScript.src.replace(/js\/[^/]*$/, 'img/');
-
-  /* osint: the relationship graph, same groups and colours as the real one.
-     Points are placed by hand on a 600 x 270 board so the labels never touch. */
-  var GROUPS = [
-    ['var(--amber)', [['www', 345, 34], ['mail', 408, 36], ['vpn', 386, 106], ['staging', 486, 56], ['api', 520, 94], ['intranet', 468, 128]]],
-    ['var(--green)', [['Microsoft 365', 455, 170], ['Atlassian', 398, 204], ['Stripe', 505, 214], ['Zendesk', 428, 246], ['Salesforce', 316, 238]]],
-    ['var(--cyan)', [['Cloudflare', 218, 210], ['Amazon', 135, 182], ['Hetzner', 238, 248]]],
-    ['var(--pink)', [['example.net', 178, 134], ['example.org', 118, 96], ['examp1e.com', 246, 34], ['example.shop', 148, 58]]]
-  ];
-  function osint(el) {
-    var big = el.hasAttribute('data-large') && el.clientWidth > 700;
-    var W = big ? 1000 : 600, H = big ? 440 : 270, cx = W / 2, cy = H / 2, lines = '', dots = '', n = 0;
-    GROUPS.forEach(function (g) {
-      g[1].forEach(function (node) {
-        var x = node[1] / 600 * W, y = node[2] / 270 * H, right = x > cx;
-        lines += '<line x1="' + cx + '" y1="' + cy + '" x2="' + x + '" y2="' + y + '" stroke="' + g[0] + '" pathLength="1" style="--i:' + n++ + '"/>';
-        dots += '<circle cx="' + x + '" cy="' + y + '" r="4.5" fill="' + g[0] + '"/>' +
-          '<text x="' + (x + (right ? 10 : -10)) + '" y="' + (y + 4) + '" text-anchor="' + (right ? 'start' : 'end') + '">' + node[0] + '</text>';
-      });
-    });
-    el.innerHTML = '<svg class="pv-graph" viewBox="0 0 ' + W + ' ' + H + '">' + lines + dots +
-      '<g class="pv-graph__hub"><rect x="' + (cx - 58) + '" y="' + (cy - 16) + '" width="116" height="32" rx="6"/>' +
-      '<text x="' + cx + '" y="' + (cy + 4.5) + '" text-anchor="middle">example.com</text></g></svg>';
-  }
 
   /* vulndb: a search for "injection"; these are titles from the database */
   function vulndb(el) {
@@ -84,7 +59,7 @@
     }).join('');
   }
 
-  var make = { osint: osint, vulndb: vulndb, checklist: checklist, notepluspp: notepluspp, polyword: polyword, tko: tko };
+  var make = { vulndb: vulndb, checklist: checklist, notepluspp: notepluspp, polyword: polyword, tko: tko };
   Array.prototype.forEach.call(document.querySelectorAll('[data-preview]'), function (el) {
     var fn = make[el.getAttribute('data-preview')];
     if (fn) fn(el);
