@@ -1311,7 +1311,13 @@ html.no-fx .portal__icon path { animation: none !important; }
 
 .brand { font-weight: 500; font-size: var(--fs-md); }
 /* yellow ring around the icon */
-.brand__mark { width: 34px; height: 34px; padding: 0; background: none; border: 1.5px solid color-mix(in srgb, var(--cyan) 65%, var(--bg)); }
+.brand__mark { width: 34px; height: 34px; padding: 0; background: none; border: 0; box-shadow: 0 0 12px 1px rgba(242, 201, 76, 0.6), 0 0 28px 4px rgba(242, 201, 76, 0.32); animation: brand-pulse 4.5s ease-in-out infinite; }
+/* slow pulse of the yellow glow behind the header icon */
+@keyframes brand-pulse {
+  0%, 100% { box-shadow: 0 0 12px 1px rgba(242, 201, 76, 0.6), 0 0 28px 4px rgba(242, 201, 76, 0.32); }
+  50% { box-shadow: 0 0 9px 0 rgba(242, 201, 76, 0.34), 0 0 20px 2px rgba(242, 201, 76, 0.14); }
+}
+@media (prefers-reduced-motion: reduce) { .brand__mark { animation: none; } }
 .nav a:hover { background: none; }
 .nav a[aria-current="page"] { color: var(--text); }
 .nav a[aria-current="page"]::before { display: none; }
